@@ -1,0 +1,24 @@
+# Model checkpoints
+out/
+out_augmented/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Output files
+*.txt
+*.pkl
+*.sql
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/
+*.db
+
+# Other
+.DS_Store
